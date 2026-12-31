@@ -1,0 +1,1 @@
+{"name": "مصاريف البيت", "short_name": "مصاريف", "start_url": "./", "display": "standalone", "lang": "ar", "dir": "rtl", "background_color": "#f0f9ff", "theme_color": "#21D6FE", "icons": [{"src": "icon192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon512.png", "sizes": "512x512", "type": "image/png"}]}
